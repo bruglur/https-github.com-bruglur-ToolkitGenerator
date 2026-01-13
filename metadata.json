@@ -1,0 +1,5 @@
+{
+  "name": "Italian Identity Toolkit",
+  "description": "A comprehensive utility for generating and validating Italian Tax Codes (Codice Fiscale) and VAT numbers (Partita IVA), featuring random generation and formal verification.",
+  "requestFramePermissions": []
+}
